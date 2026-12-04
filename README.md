@@ -1,4 +1,4 @@
-# 🎨 Living ASCII Portrait
+pic# 🎨 Living ASCII Portrait
 
 <p align="center">
   <img src="./public/banner.jpg" alt="Living ASCII Portrait Banner" width="100%">
